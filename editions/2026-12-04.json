@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T15:50:52.019370+01:00",
+  "title": "Daily Space News",
+  "mode": "rss",
+  "article_count": 33,
+  "articles": [
+    {
+      "id": "af09f735f401",
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "published": "2026-12-04T05:05:00+00:00",
+      "category": "Misiones",
+      "label": "NASA"
+    },
+    {
+      "id": "6a9ceb5de542",
+      "title": "Major Storm Soaks Southern California",
+      "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "published": "2026-12-04T05:01:00+00:00",
+      "category": "Ingeniería",
+      "label": "NASA"
+    },
+    {
+      "id": "bfdf4d8f591b",
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "published": "2026-12-03T21:14:28+00:00",
+      "category": "Misiones",
+      "label": "NASA"
+    },
+    {
+      "id": "8813b437d445",
+      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+      "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+      "published": "2026-12-03T19:27:00+00:00",
+      "category": "Ingeniería",
+      "label": "NASA"
+    },
+    {
+      "id": "a1ce4b889d4a",
+      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+      "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+      "published": "2026-12-03T18:19:00+00:00",
+      "category": "Ingeniería",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "7aba415199d5",
+      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+      "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+      "published": "2026-12-03T18:00:00+00:00",
+      "category": "Lanzadores",
+      "label": "NASA"
+    },
+    {
+      "id": "72914003cc10",
+      "title": "I Am Artemis: Patricia Ortiz",
+      "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+      "published": "2026-12-03T17:00:00+00:00",
+      "category": "Misiones",
+      "label": "NASA"
+    },
+    {
+      "id": "a7224c75d6f9",
+      "title": "The threats to space and the space industry in 2027",
+      "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […] The post The threats to space and the space industry in 2027 appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
+      "published": "2026-12-03T16:44:38+00:00",
+      "category": "Industria",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "c9277faa48a7",
+      "title": "Astronaut Installs IROSA",
+      "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+      "published": "2026-12-03T15:40:36+00:00",
+      "category": "Ingeniería",
+      "label": "NASA"
+    },
+    {
+      "id": "e6ba7ebc9d2e",
+      "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
+      "summary": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European Space Agency (ESA) has provisionally estimated that developing the capability could cost €9 billion. The proposed crew transportation capability will […] The post European Crew Launch Capability Could Require Second Ariane 6 Launch Pad appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
+      "published": "2026-12-03T14:01:21+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "8616c0b786a3",
+      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+      "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+      "published": "2026-12-03T07:56:43+00:00",
+      "category": "Ingeniería",
+      "label": "NASA"
+    },
+    {
+      "id": "f1607951169f",
+      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+      "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+      "published": "2026-12-03T07:12:31+00:00",
+      "category": "Misiones",
+      "label": "NASA"
+    },
+    {
+      "id": "de9e2e79d0b9",
+      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+      "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s […]",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+      "published": "2026-12-03T05:05:00+00:00",
+      "category": "Misiones",
+      "label": "NASA"
+    },
+    {
+      "id": "8b92d76989a3",
+      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
+      "published": "2026-12-03T02:00:00+00:00",
+      "category": "Ingeniería",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "56ba82f99bff",
+      "title": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
+      "summary": "Portugal is moving ahead with plans to build a €15 million launch facility for the Portuguese Air Force on the island of Santa Maria in the Azores. The plans have drawn opposition from the company developing a commercial spaceport on the island, which has warned that it could be forced to abandon the project if […] The post Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
+      "published": "2026-12-02T15:39:52+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "bda92980d792",
+      "title": "Basalt Space: Why we’re here.",
+      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/basalt-space-why-were-here/",
+      "published": "2026-12-02T14:00:00+00:00",
+      "category": "Satélites",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "c625cbd4d4f7",
+      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+      "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+      "published": "2026-12-02T04:08:48+00:00",
+      "category": "Satélites",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "7e83a7700e73",
+      "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+      "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+      "published": "2026-12-01T15:45:53+00:00",
+      "category": "Industria",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "13b976f208bc",
+      "title": "Swedish MPs Want to Send Astronaut to the Moon by 2036",
+      "summary": "Six members of Sweden’s Liberal Party have submitted a motion to the country’s parliament calling for the adoption of a national objective to send a Swedish astronaut to the Moon by 2036. The motion, submitted on 27 November, is part of a broader proposal that includes six motions aimed at strengthening Sweden’s position in the […] The post Swedish MPs Want to Send Astronaut to the Moon by 2036 appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/swedish-mps-want-to-send-astronaut-to-the-moon-by-2036/",
+      "published": "2026-12-01T13:22:30+00:00",
+      "category": "Misiones",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "12b27facad33",
+      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+      "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+      "published": "2026-12-01T11:00:00+00:00",
+      "category": "Satélites",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "87fc55297404",
+      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
+      "summary": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […] The post OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
+      "published": "2026-11-30T14:00:00+00:00",
+      "category": "Industria",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "b521ed8d9308",
+      "title": "Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket",
+      "summary": "German rocket builder Isar Aerospace has unveiled plans to develop a partially reusable super heavy-lift launch vehicle capable of delivering payloads of up to 50 tonnes to low Earth orbit. The company plans to launch the rocket for the first time in 2031. Announced on 30 November during the inauguration of the company’s new headquarters […] The post Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
+      "published": "2026-11-30T11:54:30+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "660b394f24a1",
+      "title": "HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System",
+      "summary": "German rocket builder HyImpulse has completed the first hot-fire test of its HyPLOX-90 hybrid rocket motor equipped with a thrust vector control system, marking a milestone in the development of its SL1 orbital launch vehicle. HyImpulse announced the successful test in a 27 November update. Speaking to European Spaceflight, the company confirmed that the test […] The post HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/hyimpulse-completes-first-hot-fire-test-with-sl1-thrust-vector-control-system/",
+      "published": "2026-11-28T06:00:22+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "0dcdf813d7ba",
+      "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
+      "summary": "Paris, France | November 2026 — Novaspace’s Space Defense & Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting […] The post Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
+      "published": "2026-11-27T15:35:22+00:00",
+      "category": "Ingeniería",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "4fceb4ff5761",
+      "title": "Hundreds of ArianeGroup Workers Strike in Bremen",
+      "summary": "Nearly 650 employees at ArianeGroup’s facility in Bremen, Germany, participated in a 24-hour strike on 24 November. The facility is responsible for the production of Ariane 6 upper stages. In a statement published on 24 November, German trade union IG Metall announced that nearly 39,000 employees at 22 facilities across northern Germany had participated in […] The post Hundreds of ArianeGroup Workers Strike in Bremen appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/",
+      "published": "2026-11-27T14:32:07+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "a4f1a9854489",
+      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
+      "summary": "In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. They discuss how the war in Ukraine represented a wakeup call for how Europe and the United […] The post The ‘bare-knuckled’ future of life in space with Tim Marshall appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/",
+      "published": "2026-11-26T17:53:00+00:00",
+      "category": "Misiones",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "6bb1c68dbad9",
+      "title": "Thales Alenia Space to Establish Dedicated Company for Cargo Return Services",
+      "summary": "Thales Alenia Space is planning to establish a dedicated company to support the development and commercialisation of its proposed space station cargo transportation service. In a joint statement published on 13 November, Italian trade unions FIM, FIOM and UILM detailed the outcome of a meeting with Thales Alenia Space’s executive management team. One of the […] The post Thales Alenia Space to Establish Dedicated Company for Cargo Return Services appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/thales-alenia-space-to-establish-dedicated-company-for-cargo-return-services/",
+      "published": "2026-11-26T13:13:32+00:00",
+      "category": "Industria",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "dca0619fd722",
+      "title": "MaiaSpace Ships Maia Mechanical Models to Launch Site",
+      "summary": "ArianeGroup subsidiary MaiaSpace has shipped full-scale mechanical models of the first and second stages of its Maia rocket to French Guiana. The stages will be used for a series of combined tests at the Guiana Space Centre in the first half of 2027. MaiaSpace announced on 25 November that the two stages left the company’s […] The post MaiaSpace Ships Maia Mechanical Models to Launch Site appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/maiaspace-ships-maia-mechanical-models-to-launch-site/",
+      "published": "2026-11-25T18:51:13+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "7518f4bcf963",
+      "title": "Arianespace Completes 10th Ariane 6 Flight With Next Expected on 17 December",
+      "summary": "Arianespace has successfully completed the tenth flight of its Ariane 6 rocket, deploying another 36 Amazon Leo satellites into orbit. The rocket’s sixth and likely final flight of 2026 is currently expected to take place on 17 December. The Ariane 6 rocket lifted off from the Guiana Space Centre at 11:14 UTC on 24 November. […] The post Arianespace Completes 10th Ariane 6 Flight With Next Expected on 17 December appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/arianespace-completes-10th-ariane-6-flight-with-next-expected-on-17-december/",
+      "published": "2026-11-24T19:55:08+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "cec04444459c",
+      "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
+      "summary": "Bremen, 18 November 2026 – Simera Sense, Spacemanic, Zaitra and World from Space have signed a Memorandum of Understanding in Bremen to cooperate on a complete mission solution built around […] The post Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
+      "published": "2026-11-24T15:17:50+00:00",
+      "category": "Misiones",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "6248be7f74f1",
+      "title": "BepiColombo Enters Orbit Around Mercury Despite “Software Glitch”",
+      "summary": "The European Space Agency’s BepiColombo mission has successfully entered orbit around Mercury despite a software glitch that resulted in a shorter-than-planned thruster burn. According to the agency’s 23 November update, the BepiColombo spacecraft reoriented itself at 17:51 CET on 21 November, resulting in a planned loss of communications with Earth. At 19:24 CET, the spacecraft […] The post BepiColombo Enters Orbit Around Mercury Despite “Software Glitch” appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/bepicolombo-enters-orbit-around-mercury-despite-software-glitch/",
+      "published": "2026-11-24T08:50:01+00:00",
+      "category": "Satélites",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "0b33705585ec",
+      "title": "The sweet spot for constellation size",
+      "summary": "In this episode of Space Minds, SpaceNews’ Mike Gruss speaks with Jan Smolders, the chief commercial officer at Space Inventor. During a conversation at Space Tech Expo Europe, they discuss […] The post The sweet spot for constellation size appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/the-sweet-spot-for-constellation-size/",
+      "published": "2026-11-19T17:25:17+00:00",
+      "category": "Satélites",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "4bf519874845",
+      "title": "Making the case for optical",
+      "summary": "In this episode of Space Minds, SpaceNews’ Mike Gruss speaks with Jean-François Morizur, the co-founder and CEO of Cailabs, at Space Tech Expo Europe. Morizur discusses the misconceptions with laser […] The post Making the case for optical appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/making-the-case-for-optical/",
+      "published": "2026-11-19T15:38:18+00:00",
+      "category": "Ingeniería",
+      "label": "SPACENEWS"
+    }
+  ],
+  "feed_errors": [
+    "ESA: HTTPError"
+  ],
+  "note": "Titulares y descripciones recopilados automáticamente de fuentes RSS. La traducción editorial con IA no está activada en esta versión gratuita."
+}
