@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:30:20.677145+01:00",
+  "title": "Daily Space News",
+  "mode": "rss",
+  "article_count": 32,
+  "articles": [
+    {
+      "id": "86951388e90b",
+      "title": "Historical Wind Tunnel Gallery",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "published": "2026-12-11T19:22:28+00:00",
+      "category": "Ingeniería",
+      "label": "NASA"
+    },
+    {
+      "id": "ce9cb785f013",
+      "title": "Basic Object Motion",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "published": "2026-12-11T17:05:34+00:00",
+      "category": "Ingeniería",
+      "label": "NASA"
+    },
+    {
+      "id": "057dc2737bda",
+      "title": "Motion of Free Falling Object",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "published": "2026-12-11T17:04:57+00:00",
+      "category": "Ingeniería",
+      "label": "NASA"
+    },
+    {
+      "id": "e1c16d30a2c4",
+      "title": "Free Fall without Air Resistance",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "published": "2026-12-11T17:04:40+00:00",
+      "category": "Ingeniería",
+      "label": "NASA"
+    },
+    {
+      "id": "641dc5c7974e",
+      "title": "Falling Object with Air Resistance",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "published": "2026-12-11T17:04:24+00:00",
+      "category": "Ingeniería",
+      "label": "NASA"
+    },
+    {
+      "id": "e343642cbe10",
+      "title": "Aircraft Motion – Newton’s first law",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "published": "2026-12-11T17:03:30+00:00",
+      "category": "Ingeniería",
+      "label": "NASA"
+    },
+    {
+      "id": "6dd90c634e6e",
+      "title": "Aircraft Translations",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+      "published": "2026-12-11T17:03:11+00:00",
+      "category": "Ingeniería",
+      "label": "NASA"
+    },
+    {
+      "id": "018a3e583058",
+      "title": "Airplane Parts and Function",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+      "published": "2026-12-11T17:02:03+00:00",
+      "category": "Misiones",
+      "label": "NASA"
+    },
+    {
+      "id": "42b4dc52a389",
+      "title": "Fuselage",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+      "published": "2026-12-11T17:01:46+00:00",
+      "category": "Misiones",
+      "label": "NASA"
+    },
+    {
+      "id": "f94b7ab9a6a9",
+      "title": "Winglets",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of drag, called induced drag, or drag due to lift. Induced drag […]",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
+      "published": "2026-12-11T17:01:11+00:00",
+      "category": "Ingeniería",
+      "label": "NASA"
+    },
+    {
+      "id": "1c6dfffa4eb0",
+      "title": "Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%",
+      "summary": "Italian aerospace and defence giant Leonardo has announced plans to increase its stake in Avio from 18.04% to as much as 29.9%. Despite the move, the company has expressed support for Finnish satellite operator ICEYE’s interest in acquiring Avio and ruled out launching a competing bid. In a 10 December announcement, Leonardo confirmed that its […] The post Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30% appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/",
+      "published": "2026-12-11T06:00:47+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "81ddd6ee5555",
+      "title": "Space Force targets budget and procurement rules in next phase of reforms",
+      "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+      "published": "2026-12-10T15:36:06+00:00",
+      "category": "Ingeniería",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "f704ab4be3f9",
+      "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
+      "summary": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three months after the agency announced contracts with the company’s three competitors. In a 10 December update to its original 27 August announcement, ESA confirmed that it had signed the contract with […] The post ESA Awards MaiaSpace Launcher Challenge Contract Months After Others appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
+      "published": "2026-12-10T15:25:45+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "c114494f3802",
+      "title": "A new test for Space Force acquisition",
+      "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+      "published": "2026-12-10T15:03:03+00:00",
+      "category": "Ingeniería",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "6fce4fe123a7",
+      "title": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
+      "summary": "The European Space Agency has identified shortcomings in the design of Space Rider’s recovery system as one of three factors likely to have contributed to a failed drop test. The test resulted in the loss of a full-scale model of the reusable spacecraft in October. On 9 December, ESA published a summary of the preliminary […] The post ESA to Redesign Space Rider Recovery System Following Failed Drop Test appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/",
+      "published": "2026-12-10T06:00:28+00:00",
+      "category": "Satélites",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "f3b8fc9a96b7",
+      "title": "Finding the gaps in space situational awareness",
+      "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+      "published": "2026-12-09T18:01:26+00:00",
+      "category": "Ingeniería",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "aed91caca144",
+      "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+      "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+      "published": "2026-12-09T14:00:00+00:00",
+      "category": "Lanzadores",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "75a88d8d2b88",
+      "title": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
+      "summary": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial markets regulator. In a 7 December announcement, ICEYE confirmed that its Italian subsidiary, Iris 2, had submitted its offer document to the Italian Companies and Exchange Commission (CONSOB). The submission came on […] The post ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/",
+      "published": "2026-12-09T07:16:54+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "dacb08cae4ba",
+      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, Space appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+      "published": "2026-12-08T16:09:19+00:00",
+      "category": "Satélites",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "ed0b4e9ddf80",
+      "title": "ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation",
+      "summary": "ArianeGroup has confirmed that it requested a meeting with French lawmaker Arnaud Saint-Martin, whose political party, La France Insoumise (LFI), has proposed bringing the company under state control. French news outlet BFM Business first reported on the planned meeting on 1 December, noting that Saint-Martin, who oversees the development of LFI’s space policy, was due […] The post ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/",
+      "published": "2026-12-08T15:31:30+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "944b2674fc66",
+      "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
+      "summary": "French Minister of the Armed Forces Catherine Vautrin has awarded European Space Agency (ESA) astronaut Sophie Adenot the Gold Medal for National Defence in recognition of her record-breaking Epsilon mission aboard the International Space Station (ISS). In a 7 December social media post, Vautrin announced that she had presented Adenot with the decoration during a […] The post ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
+      "published": "2026-12-07T14:52:28+00:00",
+      "category": "Misiones",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "463b4692bf68",
+      "title": "Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027",
+      "summary": "As the German aerospace agency DLR conducts a final round of testing of its Reusability Flight Experiment (ReFEx), it has announced that it is targeting May 2027 for the demonstrator’s launch. The flight had previously been expected to take place before the end of 2026. In a 3 December update, DLR revealed that ReFEx is […] The post Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027 appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
+      "published": "2026-12-06T06:00:31+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "7ad704d11af8",
+      "title": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
+      "summary": "The European Space Agency (ESA) will ask its member states to approve the redirection of €260 million in existing funding to support a new set of exploration priorities. The funding will be drawn from three existing exploration programmes in which resources have been freed up as a result of decisions taken by the United States. […] The post ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/",
+      "published": "2026-12-05T06:00:50+00:00",
+      "category": "Industria",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "dab6751edb71",
+      "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
+      "summary": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announced on 3 December, the contract is the first awarded under a €7.44 million framework agreement secured to Hisdesat in early October. The agreement […] The post Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
+      "published": "2026-12-04T15:04:15+00:00",
+      "category": "Satélites",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "a1ce4b889d4a",
+      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+      "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+      "published": "2026-12-03T18:19:00+00:00",
+      "category": "Ingeniería",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "a7224c75d6f9",
+      "title": "The threats to space and the space industry in 2027",
+      "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […] The post The threats to space and the space industry in 2027 appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
+      "published": "2026-12-03T16:44:38+00:00",
+      "category": "Industria",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "e6ba7ebc9d2e",
+      "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
+      "summary": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European Space Agency (ESA) has provisionally estimated that developing the capability could cost €9 billion. The proposed crew transportation capability will […] The post European Crew Launch Capability Could Require Second Ariane 6 Launch Pad appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
+      "published": "2026-12-03T14:01:21+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "8b92d76989a3",
+      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
+      "published": "2026-12-03T02:00:00+00:00",
+      "category": "Ingeniería",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "bda92980d792",
+      "title": "Basalt Space: Why we’re here.",
+      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/basalt-space-why-were-here/",
+      "published": "2026-12-02T14:00:00+00:00",
+      "category": "Satélites",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "c625cbd4d4f7",
+      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+      "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+      "published": "2026-12-02T04:08:48+00:00",
+      "category": "Satélites",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "7e83a7700e73",
+      "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+      "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+      "published": "2026-12-01T15:45:53+00:00",
+      "category": "Industria",
+      "label": "SPACENEWS"
+    },
+    {
+      "id": "12b27facad33",
+      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+      "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+      "published": "2026-12-01T11:00:00+00:00",
+      "category": "Satélites",
+      "label": "SPACENEWS"
+    }
+  ],
+  "feed_errors": [
+    "ESA: HTTPError"
+  ],
+  "note": "Titulares y descripciones recopilados automáticamente de fuentes RSS. La traducción editorial con IA no está activada en esta versión gratuita."
+}
