@@ -1,10 +1,40 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T00:30:20.677145+01:00",
+  "generated_at": "2026-12-12T23:10:45.380211+01:00",
   "title": "Daily Space News",
   "mode": "rss",
   "article_count": 32,
   "articles": [
+    {
+      "id": "39639dd622d1",
+      "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
+      "summary": "The European Space Agency has confirmed that the first flight of its Themis reusable rocket demonstrator will not take place in 2026. On 22 October, ESA Director of Space Transportation Géraldine Naja explained that ArianeGroup and SSC Space would make a go/no-go decision before the end of November, ahead of the winter shutdown at the […] The post ESA Confirms First Themis Flight Test Will Not Take Place in 2026 appeared first on European Spaceflight .",
+      "source": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
+      "published": "2026-12-12T06:00:24+00:00",
+      "category": "Lanzadores",
+      "label": "EUROPEAN SPACEFLIGHT"
+    },
+    {
+      "id": "fa5412b61f1e",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "published": "2026-12-12T05:05:00+00:00",
+      "category": "Misiones",
+      "label": "NASA"
+    },
+    {
+      "id": "7f8183682d40",
+      "title": "What comes next for the Space Development Agency",
+      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+      "published": "2026-12-12T01:10:18+00:00",
+      "category": "Ingeniería",
+      "label": "SPACENEWS"
+    },
     {
       "id": "86951388e90b",
       "title": "Historical Wind Tunnel Gallery",
@@ -93,16 +123,6 @@
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
       "published": "2026-12-11T17:01:46+00:00",
       "category": "Misiones",
-      "label": "NASA"
-    },
-    {
-      "id": "f94b7ab9a6a9",
-      "title": "Winglets",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of drag, called induced drag, or drag due to lift. Induced drag […]",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-      "published": "2026-12-11T17:01:11+00:00",
-      "category": "Ingeniería",
       "label": "NASA"
     },
     {
@@ -266,16 +286,6 @@
       "label": "SPACENEWS"
     },
     {
-      "id": "e6ba7ebc9d2e",
-      "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
-      "summary": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European Space Agency (ESA) has provisionally estimated that developing the capability could cost €9 billion. The proposed crew transportation capability will […] The post European Crew Launch Capability Could Require Second Ariane 6 Launch Pad appeared first on European Spaceflight .",
-      "source": "European Spaceflight",
-      "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
-      "published": "2026-12-03T14:01:21+00:00",
-      "category": "Lanzadores",
-      "label": "EUROPEAN SPACEFLIGHT"
-    },
-    {
       "id": "8b92d76989a3",
       "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
       "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy appeared first on SpaceNews .",
@@ -313,16 +323,6 @@
       "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
       "published": "2026-12-01T15:45:53+00:00",
       "category": "Industria",
-      "label": "SPACENEWS"
-    },
-    {
-      "id": "12b27facad33",
-      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-      "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering appeared first on SpaceNews .",
-      "source": "SpaceNews",
-      "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
-      "published": "2026-12-01T11:00:00+00:00",
-      "category": "Satélites",
       "label": "SPACENEWS"
     }
   ],
