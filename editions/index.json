@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2026-12-17",
+      "article_count": 29,
+      "file": "2026-12-17.json"
+    },
+    {
       "date": "2026-12-16",
       "article_count": 28,
       "file": "2026-12-16.json"
